@@ -1,0 +1,51 @@
+  1 try { . "c:\Program Files\Microsoft VS Code\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+   2 git- to load git
+   3 dir -a
+   4 dir
+   5 ls
+   6 ls -a
+   7 dir -Force - To view all the hidden files 
+   8 dir
+   9 dir -a
+  10 cd .git to move to the directory
+  11 clear
+  12 git init initialize empty git repository
+  13 git status to check teh status of the files
+  14 vim testing.py
+  15 vi testing.py
+  16 testing.pu
+  17 testing.py
+  18 clear
+  19 cd...
+  20 cd..
+  21 testing.py
+  22 testing.py
+  23 python testing.py to run the python file
+  24 install python
+  25 clear
+  26 ls
+  27 git status
+  28 python testing.py
+  29 git status
+  30 git commit to commit the file changes
+  31 git add
+  32 git add testing.pyu
+  33 git add testing.py to add file for tracking 
+  34 git status
+  35 clear
+  36 git rm--cache
+  37 clear
+  38 git status
+  39 git commit -m "added testing file" to move the file to staged
+  40 git status
+  41 rm testing.p
+  42 rm testing.pu
+  43 rm testing.py
+  44 git status
+  45 git restore .
+  46 git status
+  47 ls
+  48 python testing.py
+  49 clar
+  50 cleara
+  51 clear
